@@ -2,6 +2,11 @@
 
 Capacitor 8 plugin que grava **bytes já baixados pelo app** na coleção Downloads do Android via `MediaStore.Downloads` (API 29+) com fallback para `Environment.DIRECTORY_DOWNLOADS` em API 28 e inferior.
 
+> **Status de distribuição:** repositório GitHub
+> `https://github.com/wellington0dev/capacitor-file-downloader.git` privado.
+> O pacote está marcado `private` e `UNLICENSED`; escolha e inclua uma licença
+> antes de qualquer publicação ou mudança de visibilidade.
+
 O plugin **não faz requisições de rede**, não conhece tokens de download e não interpreta `Content-Disposition`: a aplicação resolve a URL autenticada, busca os bytes e entrega apenas `base64`, `filename`, `mimeType` e, opcionalmente, `subfolder`. Mantém-se separado de `capacitor-native-notifications`.
 
 ## API
