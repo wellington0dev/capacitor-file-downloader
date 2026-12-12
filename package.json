@@ -2,7 +2,7 @@
   "name": "capacitor-file-downloader",
   "version": "0.1.0",
   "description": "Capacitor 8 plugin that saves already-downloaded bytes into the Android Downloads collection via MediaStore, with a safe web implementation.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "main": "dist/index.js",
@@ -13,7 +13,8 @@
     "android/src/main/",
     "android/build.gradle",
     "docs/",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
